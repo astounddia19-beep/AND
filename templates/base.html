@@ -1,0 +1,29 @@
+<!-- mecano_motors/templates/base.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Mecano Motor's{% endblock %}</title>
+    
+    {% load static %}
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Mecano Motor's</h1>
+        <nav>
+            <a href="/">Accueil</a> |
+            <a href="/accounts/signup/">Inscription</a> |
+            <a href="/accounts/login/">Connexion</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mecano Motor's</p>
+    </footer>
+</body>
+</html>
